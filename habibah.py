@@ -75,4 +75,3 @@ print(input("Enter 1st student ID: "))
 print(input("Enter 1st student Course: "))
 print(input("Enter 1st student marks: "))
 
-
